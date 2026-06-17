@@ -1,0 +1,2 @@
+# MS
+microservice project structure
